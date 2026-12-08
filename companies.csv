@@ -1,15 +1,16 @@
 company,tagline,url
 Memorable,reducing agent reasoning into a graph search problem,https://www.ycombinator.com/companies/memorable
 Infinilearn,Infinilearn is a math RPG for 3rd–9th graders.,https://www.ycombinator.com/companies/infinilearn
+Jog,"Jog is a faster, cheaper, and more reliable way to run CI",https://www.ycombinator.com/companies/jog
 Melso,"Self-driving accounting, tax and payroll",https://www.ycombinator.com/companies/melso
 HIRO Industries,"We’re building an American robotics platform, starting with Origin,…",https://www.ycombinator.com/companies/hiro-industries
 Opsis,Autocomplete everywhere that knows your work,https://www.ycombinator.com/companies/opsis
 Render,AI CMO that puts marketing on autopilot,https://www.ycombinator.com/companies/render
 Asterline,Quantitative trading of prediction markets,https://www.ycombinator.com/companies/asterline
 Vibe Robotics,Robotics workforce for hotels,https://www.ycombinator.com/companies/vibe-robotics
-Luminary,AI CEO that leads human & agent teams on company-wide missions,https://www.ycombinator.com/companies/luminary
-Clusy Inc.,"Portable, stateful compute for AI training",https://www.ycombinator.com/companies/clusy-inc
-DataNode,Quant models for the physical world,https://www.ycombinator.com/companies/datanode
+Luminary,The single OS to run an AI-native startup,https://www.ycombinator.com/companies/luminary
+Fluid,"Portable, stateful compute for AI workloads",https://www.ycombinator.com/companies/fluid
+DataNode,Quantitative models for physical markets,https://www.ycombinator.com/companies/datanode
 AgentWeb,we build reliable web infrastructure for agents,https://www.ycombinator.com/companies/agentweb
 ProtoFlow AI,AI Native PCB Design. From prompt to verifiable output.,https://www.ycombinator.com/companies/protoflow-ai
 SPITA Labs,Networking for power and data in robots and servers,https://www.ycombinator.com/companies/spita-labs
@@ -155,7 +156,7 @@ Evardi,Automating outage engineering for the electric grid,https://www.ycombinat
 Streamline Systems,Building the replacement for GPS,https://www.ycombinator.com/companies/streamline-systems
 Caladh,Anti-drone defense for the maritime domain,https://www.ycombinator.com/companies/caladh
 Kairox Systems,Autonomous drones that fly and swim,https://www.ycombinator.com/companies/kairox-systems
-Deploy,Deploying AI powered robots to automate complex tasks,https://www.ycombinator.com/companies/deploy
+Deploy Robotics,Deploying AI powered robots to automate complex tasks,https://www.ycombinator.com/companies/deploy-robotics
 Shepherd Robotics,Robots for high skilled labor powering AI infrastructure,https://www.ycombinator.com/companies/shepherd-robotics
 Praxis,"Praxis agents run law firm operations, from first inquiry to billing.",https://www.ycombinator.com/companies/praxis
 Ordo Labs,"Regulated lab software, rebuilt around AI agents",https://www.ycombinator.com/companies/ordo-labs
@@ -209,7 +210,7 @@ Outworld Labs,Robotics simulation indistinguishable from reality,https://www.yco
 Letter,Websites for agents,https://www.ycombinator.com/companies/letter-dev
 SE3 Labs,Real-World RL Environments for Physical AI,https://www.ycombinator.com/companies/se3-labs
 AnyAlpha,The agentic trading platform,https://www.ycombinator.com/companies/anyalpha
-Faraday,Autonomous Industrial Companies,https://www.ycombinator.com/companies/faraday
+Faraday,Autonomous Industrial Backoffices,https://www.ycombinator.com/companies/faraday
 OpenScaffold,AI Engineer for Enterprises,https://www.ycombinator.com/companies/openscaffold
 Agent 37,Cheapest cloud computers for AI agents,https://www.ycombinator.com/companies/agent-37
 Saccade,Building the Earliest Test for Alzheimer's Biomarkers,https://www.ycombinator.com/companies/saccade
@@ -253,7 +254,7 @@ CONUS,Medical Device Platform for Hospitals,https://www.ycombinator.com/companie
 Fire Wallet,Fire Wallet is an end-to-end encrypted payments platform.,https://www.ycombinator.com/companies/fire-wallet
 Rodeo Robotics,Robots for vehicle maintenance.,https://www.ycombinator.com/companies/rodeo-robotics
 Nxtcure Labs,AI CRO with Digital Twins,https://www.ycombinator.com/companies/nxtcure-labs
-Collar,AI-Native Investor Relations,https://www.ycombinator.com/companies/collar
+Collar,"Agent-To-Agent Exchange, starting with investor relations",https://www.ycombinator.com/companies/collar
 Reason,Reason is world's most effective agent on cost per task,https://www.ycombinator.com/companies/reason
 Degla Inc,Your intent. Onboard autonomous execution.,https://www.ycombinator.com/companies/degla-inc
 Ergodex AI,Full-stack AI-native Agentic chip design,https://www.ycombinator.com/companies/ergodex-ai
